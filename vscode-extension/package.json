@@ -1,0 +1,39 @@
+{
+  "name": "gandu-lang",
+  "displayName": "Gandu Language Support",
+  "description": "Syntax highlighting and language support for Gandu, the most powerful Desi programming language.",
+  "version": "1.0.0",
+  "publisher": "tijilkumar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tijilkumar/gandu-lang"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "gandu",
+        "aliases": [
+          "Gandu",
+          "gandu"
+        ],
+        "extensions": [
+          ".gandu"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "gandu",
+        "scopeName": "source.gandu",
+        "path": "./syntaxes/gandu.tmLanguage.json"
+      }
+    ]
+  }
+}

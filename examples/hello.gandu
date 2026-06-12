@@ -1,0 +1,13 @@
+## Yeh hai pehla Gandu program!
+
+Jai Shree Ram
+
+shuru kar {
+    bol("🐒 Namaste Duniya!")
+    bol("Gandu Language mein aapka swagat hai!")
+
+    bhai naam = sun("Tera naam kya hai? ")
+    bol("Welcome, " + naam + "! Code likh, duniya hila! 🔥")
+}
+
+Jai Hind

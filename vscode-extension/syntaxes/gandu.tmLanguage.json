@@ -1,0 +1,137 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "gandu",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#builtins"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#operators"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "begin": "###",
+          "end": "###",
+          "name": "comment.block.gandu"
+        },
+        {
+          "match": "##.*$",
+          "name": "comment.line.double-number-sign.gandu"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "match": "f\"[^\"]*\"",
+          "name": "string.interpolated.double.gandu"
+        },
+        {
+          "match": "f'[^']*'",
+          "name": "string.interpolated.single.gandu"
+        },
+        {
+          "begin": "\"",
+          "end": "\"",
+          "name": "string.quoted.double.gandu",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.gandu"
+            }
+          ]
+        },
+        {
+          "begin": "'",
+          "end": "'",
+          "name": "string.quoted.single.gandu",
+          "patterns": [
+            {
+              "match": "\\\\.",
+              "name": "constant.character.escape.gandu"
+            }
+          ]
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "match": "\\b(Jai Shree Ram|shuru kar|Jai Hind)\\b",
+          "name": "keyword.control.program.gandu"
+        },
+        {
+          "match": "\\b(bhai|pakka)\\b",
+          "name": "storage.type.gandu"
+        },
+        {
+          "match": "\\b(sach|jhooth|kuch_nahi)\\b",
+          "name": "constant.language.gandu"
+        },
+        {
+          "match": "\\b(agar|nahi toh|warna|jab tak|har ek|andar|tod_de|aage_badh)\\b",
+          "name": "keyword.control.gandu"
+        },
+        {
+          "match": "\\b(kaam|lambda|de_de)\\b",
+          "name": "keyword.control.function.gandu"
+        },
+        {
+          "match": "\\b(gang|naya|apna|baap|baap_ka)\\b",
+          "name": "keyword.control.class.gandu"
+        },
+        {
+          "match": "\\b(try_kar|pakda|chahe_jo_ho|gaali_de)\\b",
+          "name": "keyword.control.exception.gandu"
+        },
+        {
+          "match": "\\b(la|manga|se|jugaad)\\b",
+          "name": "keyword.control.import.gandu"
+        },
+        {
+          "match": "\\b(aur|ya|nahi)\\b",
+          "name": "keyword.operator.logical.gandu"
+        }
+      ]
+    },
+    "builtins": {
+      "patterns": [
+        {
+          "match": "\\b(bol|sun|chilla|naap|jhund|daal|nikaal|khazana|chabi|cheez|jod|tod|bada|chhota|badal|raand|rukja|type_bata|number|dashamlav|shabd|haan_ya_na|range|sorted|ulta|abs|gol|jod_sab|sabse_bada|sabse_chhota|ginti|jodi|naqsha|chhan)\\b(?=\\s*\\()",
+          "name": "support.function.builtin.gandu"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "match": "\\b[0-9]+(\\.[0-9]+)?\\b",
+          "name": "constant.numeric.gandu"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "match": "(\\+|\\-|\\*|\\/|\\/\\/|%|\\*\\*|==|!=|<|>|<=|>=|=|\\+=|\\-=|\\*=|\\/=)",
+          "name": "keyword.operator.gandu"
+        }
+      ]
+    }
+  }
+}

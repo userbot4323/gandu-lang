@@ -1,0 +1,44 @@
+## API Calling — Gandu Style!
+## NOTE: pip install gandu-lang[http] required
+
+Jai Shree Ram
+
+shuru kar {
+    jugaad http
+    jugaad json
+
+    bol("🐒 === API CALLING EXAMPLE === 🐒")
+    bol("")
+
+    ## GET request maarte hai
+    bhai response = api_maar("https://jsonplaceholder.typicode.com/posts/1")
+
+    agar (response["ok"] == sach) {
+        bol("✅ API call successful!")
+        bhai data = response["json"]
+        bol(f"Title: {data}")
+    }
+    warna {
+        bol("❌ API call fail ho gayi!")
+        bol(f"Status: {response}")
+    }
+
+    bol("")
+
+    ## POST request
+    bhai new_post = {"title": "Gandu Post", "body": "Yeh Gandu Language se bheja", "userId": 1}
+    bhai post_response = api_bhej("https://jsonplaceholder.typicode.com/posts", new_post)
+
+    agar (post_response["ok"] == sach) {
+        bol("✅ POST successful!")
+        bol(f"Response: {post_response}")
+    }
+
+    ## JSON string bhi bana sakte hai
+    bhai json_str = json_bana(new_post, 2)
+    bol("")
+    bol("JSON Output:")
+    bol(json_str)
+}
+
+Jai Hind

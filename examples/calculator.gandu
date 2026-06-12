@@ -1,0 +1,50 @@
+## Calculator — Gandu Style!
+
+Jai Shree Ram
+
+shuru kar {
+    bol("🐒 === GANDU CALCULATOR === 🐒")
+    bol("")
+
+    bhai a = sun("Pehla number daal: ")
+    bhai b = sun("Doosra number daal: ")
+    bhai a = number(a)
+    bhai b = number(b)
+
+    bol("")
+    bol("Choose operation:")
+    bol("1. Jod (+)")
+    bol("2. Ghata (-)")
+    bol("3. Guna (x)")
+    bol("4. Bhag (/)")
+
+    bhai choice = sun("Apna choice daal (1-4): ")
+    bhai choice = number(choice)
+
+    agar (choice == 1) {
+        bhai result = a + b
+        bol(f"Result: {a} + {b} = {result}")
+    }
+    nahi toh (choice == 2) {
+        bhai result = a - b
+        bol(f"Result: {a} - {b} = {result}")
+    }
+    nahi toh (choice == 3) {
+        bhai result = a * b
+        bol(f"Result: {a} x {b} = {result}")
+    }
+    nahi toh (choice == 4) {
+        agar (b == 0) {
+            bol("Abe 0 se divide nahi kar sakta!")
+        }
+        warna {
+            bhai result = a / b
+            bol(f"Result: {a} / {b} = {result}")
+        }
+    }
+    warna {
+        bol("Galat choice! 1 se 4 ke beech mein daal!")
+    }
+}
+
+Jai Hind

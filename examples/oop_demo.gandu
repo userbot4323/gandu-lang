@@ -1,0 +1,64 @@
+## OOP Demo — Classes, Inheritance, Methods
+
+Jai Shree Ram
+
+shuru kar {
+    bol("🐒 === OOP DEMO === 🐒")
+    bol("")
+
+    ## Class banao
+    gang Jaanwar {
+        naya(naam, awaaz) {
+            apna.naam = naam
+            apna.awaaz = awaaz
+        }
+
+        kaam bolo() {
+            bol(f"{apna.naam} bolta hai: {apna.awaaz}!")
+        }
+
+        kaam info() {
+            bol(f"Main hoon {apna.naam}")
+        }
+    }
+
+    ## Inheritance
+    gang Kutta baap_ka(Jaanwar) {
+        naya(naam) {
+            apna.naam = naam
+            apna.awaaz = "Bhow Bhow"
+            apna.type = "Kutta"
+        }
+
+        kaam fetch(cheez) {
+            bol(f"{apna.naam} ne {cheez} pakad liya!")
+        }
+    }
+
+    ## Objects banao
+    bhai billi = Jaanwar("Billi", "Meow")
+    billi.bolo()
+    billi.info()
+
+    bol("")
+
+    bhai tommy = Kutta("Tommy")
+    tommy.bolo()
+    tommy.fetch("ball")
+
+    bol("")
+
+    ## Array of objects
+    bhai zoo = [
+        Jaanwar("Sher", "Roar"),
+        Jaanwar("Gaay", "Moo"),
+        Kutta("Sheru")
+    ]
+
+    bol("Zoo ke jaanwar:")
+    har ek (j andar zoo) {
+        j.bolo()
+    }
+}
+
+Jai Hind

@@ -1,0 +1,56 @@
+## Fibonacci — Loops aur Functions demo
+
+Jai Shree Ram
+
+shuru kar {
+    ## Function banate hai fibonacci ke liye
+    kaam fibonacci(n) {
+        agar (n <= 0) {
+            de_de 0
+        }
+        nahi toh (n == 1) {
+            de_de 1
+        }
+        warna {
+            bhai a = 0
+            bhai b = 1
+            bhai i = 2
+            jab tak (i <= n) {
+                bhai temp = a + b
+                a = b
+                b = temp
+                i += 1
+            }
+            de_de b
+        }
+    }
+
+    bol("🐒 === FIBONACCI SERIES === 🐒")
+    bol("")
+
+    bhai count = 15
+    bhai series = []
+
+    har ek (i andar range(count)) {
+        bhai fib = fibonacci(i)
+        daal(series, fib)
+    }
+
+    bol(f"Pehle {count} Fibonacci numbers:")
+    bol(series)
+
+    ## Sum bhi nikal lete hai
+    bhai total = jod_sab(series)
+    bol(f"Sab ka total: {total}")
+
+    ## Even fibonacci filter karte hai
+    bol("")
+    bol("Even Fibonacci numbers:")
+    har ek (num andar series) {
+        agar (num % 2 == 0) {
+            bol(f"  → {num}")
+        }
+    }
+}
+
+Jai Hind

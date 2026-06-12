@@ -1,0 +1,26 @@
+## Telegram Bot — Gandu Style!
+## NOTE: pip install gandu-lang[telegram] required
+
+Jai Shree Ram
+
+shuru kar {
+    jugaad telegram
+
+    bol("🐒 Telegram Bot Example")
+
+    ## Bot banao token se
+    bhai token = "YOUR_BOT_TOKEN_HERE"
+    bhai bot = bot_bana(token)
+
+    ## Bot ki info dekho
+    bhai info = bot_info(bot)
+    bol(f"Bot Name: {info}")
+
+    ## Message bhejo
+    bhai chat_id = 123456789
+    msg_bhej(bot, chat_id, "Namaste! Yeh Gandu Language se bheja hai! 🐒")
+
+    bol("Message bhej diya! ✅")
+}
+
+Jai Hind
